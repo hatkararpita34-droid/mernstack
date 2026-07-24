@@ -1,0 +1,8 @@
+Hi team,
+
+Please reach out to arpita.dev@example.com for the resume builder project queries.
+For internship related help, contact services@codealpha.tech or services.codealpha@gmail.com.
+CC: john.doe123@company.co.in and support@codealpha.tech (duplicate on purpose to test uniqueness).
+
+Thanks,
+Team
